@@ -1,0 +1,9 @@
+Package: com.nightwind.mywebypass
+Name: MyWeBypass
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Description: Jailbreak-detection bypass for the My WE app (com.te.wemobile)
+Maintainer: Ahmed Hesham
+Author: Ahmed Hesham
+Section: Tweaks
+Depends: ellekit
